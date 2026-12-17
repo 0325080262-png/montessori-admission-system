@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="760" viewBox="0 0 600 760" role="img" aria-labelledby="title desc">
+  <title id="title">Sample illustrated portrait</title><desc id="desc">A custom vector illustration of a smiling child on a pale blue background. Sample, not valid identification.</desc>
+  <rect width="600" height="760" fill="#dceaf2"/><path d="M0 560Q145 480 300 550t300 0v210H0Z" fill="#c5dbe7"/>
+  <g opacity=".45" fill="#fff"><circle cx="88" cy="116" r="4"/><circle cx="510" cy="164" r="5"/><circle cx="454" cy="83" r="3"/></g>
+  <path d="M106 760c9-124 67-201 194-201s185 77 194 201" fill="#3d6484"/>
+  <path d="M242 540h116v88c-30 36-86 36-116 0Z" fill="#a75d43"/>
+  <ellipse cx="300" cy="347" rx="151" ry="183" fill="#9b543d"/>
+  <path d="M149 346c-21-98 3-203 87-234 68-25 146-7 184 43 37 47 39 117 25 194l-28-57-8-71c-76 38-149 39-224 17l-14 63Z" fill="#241d1b"/>
+  <path d="M150 342c-31-22-43 31-17 68 10 15 23 22 34 21Zm300 0c31-22 43 31 17 68-10 15-23 22-34 21Z" fill="#9b543d"/>
+  <path d="M218 350q25-19 51 0m61 0q25-19 51 0" fill="none" stroke="#33231f" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="244" cy="367" rx="6" ry="9" fill="#211a19"/><ellipse cx="354" cy="367" rx="6" ry="9" fill="#211a19"/>
+  <path d="M288 375q-13 39 3 42" fill="none" stroke="#75402f" stroke-width="7" stroke-linecap="round"/>
+  <path d="M258 452q42 35 84 0" fill="none" stroke="#672d2b" stroke-width="9" stroke-linecap="round"/><path d="M267 450q33 17 66 0" fill="none" stroke="#fff0df" stroke-width="7"/>
+  <path d="M173 277q30-83 114-93m28 0q67 6 100 73" fill="none" stroke="#302321" stroke-width="21" stroke-linecap="round"/>
+  <rect x="20" y="20" width="560" height="720" rx="8" fill="none" stroke="#fff" stroke-width="8"/>
+  <g transform="rotate(-24 300 380)" opacity=".78"><rect x="55" y="329" width="490" height="94" rx="8" fill="#fff" stroke="#a83232" stroke-width="5"/><text x="300" y="394" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="48" letter-spacing="5" fill="#a83232">SAMPLE • NOT VALID</text></g>
+</svg>

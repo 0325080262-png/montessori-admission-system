@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1160" viewBox="0 0 900 1160" role="img" aria-labelledby="t d">
+  <title id="t">Sample medical report for prototype</title><desc id="d">Fictional wellness summary, visibly marked sample and not valid. Not a diagnosis or medical certificate.</desc>
+  <rect width="900" height="1160" fill="#fff"/><rect x="32" y="32" width="836" height="1096" rx="8" fill="none" stroke="#d7e0e8" stroke-width="2"/>
+  <rect x="32" y="32" width="836" height="154" rx="8" fill="#173f82"/><path d="M32 170h836v16H32Z" fill="#d8b44a"/>
+  <text x="72" y="92" fill="#fff" font-family="Arial,sans-serif" font-size="18" letter-spacing="3">KINGDOM MONTESSORI SCHOOL</text><text x="72" y="143" fill="#fff" font-family="Arial,sans-serif" font-size="34" font-weight="700">Wellness summary</text>
+  <text x="72" y="235" fill="#173f82" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2">PROTOTYPE RECORD • FICTIONAL DETAILS</text>
+  <g font-family="Arial,sans-serif" fill="#243247"><text x="72" y="294" font-size="16" fill="#68778a">LEARNER</text><text x="72" y="325" font-size="24" font-weight="700">Sample Learner</text><text x="490" y="294" font-size="16" fill="#68778a">REVIEW DATE</text><text x="490" y="325" font-size="22">14 October 2026</text></g>
+  <path d="M72 360h756" stroke="#dce3ed" stroke-width="2"/>
+  <text x="72" y="414" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#173f82">General observation</text><text x="72" y="453" font-family="Arial,sans-serif" font-size="19" fill="#243247">Example text for a school admissions interface.</text><text x="72" y="483" font-family="Arial,sans-serif" font-size="19" fill="#243247">No health assessment was performed.</text>
+  <text x="72" y="551" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#173f82">Information shared by guardian</text>
+  <rect x="72" y="575" width="756" height="122" rx="8" fill="#f3f6fa"/><text x="96" y="617" font-family="Arial,sans-serif" font-size="18" fill="#243247">Conditions: None stated in this fictional example</text><text x="96" y="655" font-family="Arial,sans-serif" font-size="18" fill="#243247">Allergies: None stated in this fictional example</text>
+  <rect x="72" y="736" width="756" height="112" rx="8" fill="#fff9e8" stroke="#ead89d"/><text x="96" y="781" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#654d0d">Prototype notice</text><text x="96" y="817" font-family="Arial,sans-serif" font-size="17" fill="#654d0d">Not a diagnosis, medical advice, or clinician-issued report.</text>
+  <text x="72" y="931" font-family="Arial,sans-serif" font-size="16" fill="#68778a">No real patient, practitioner, clinic, or examination is represented.</text><path d="M72 966h756" stroke="#dce3ed" stroke-width="2"/>
+  <g transform="rotate(-22 450 605)" opacity=".20"><text x="450" y="625" text-anchor="middle" font-family="Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="7" fill="#a83232">SAMPLE • NOT VALID</text></g>
+  <rect x="32" y="1056" width="836" height="72" fill="#f6f8fb"/><text x="72" y="1101" font-family="Arial,sans-serif" font-size="16" fill="#68778a">DEMO MATERIAL ONLY</text><text x="828" y="1101" text-anchor="end" font-family="Arial,sans-serif" font-size="16" fill="#68778a">01 / 01</text>
+</svg>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Class Management | Kingdom Montessori School</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <div class="brand">
+        <img class="brand__logo" src="assets/images/logo.SVG" alt="" width="64" height="76">
+        <span class="brand__text">
+          <strong>Kingdom Montessori School</strong>
+          
+        </span>
+      </div>
+      <nav class="site-nav" aria-label="Administrator navigation">
+        <a class="button button--secondary" href="admin-dashboard.html">Admissions overview</a>
+        <button class="button button--secondary" id="admin-logout-button" type="button">Log out</button>
+      </nav>
+    </div>
+  </header>
+
+  <main tabindex="-1" id="main-content" class="admin-dashboard-page">
+    <div class="container">
+      <section class="dashboard-heading">
+        <div>
+          <p class="eyebrow eyebrow--green">Administrator portal</p>
+          <h1>Manage classes</h1>
+          <p>Set class capacity and control which classes are open for applications.</p>
+        </div>
+      </section>
+      <p class="form-message form-message--error" id="admin-session-message" role="status" aria-live="polite" hidden></p>
+
+      <section class="card class-form-panel" aria-labelledby="class-form-title">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow eyebrow--green">Class details</p>
+            <h2 id="class-form-title">Add a class</h2>
+          </div>
+        </div>
+        <form id="class-form">
+          <input id="class-id" name="classId" type="hidden">
+          <div class="class-form-grid">
+            <div class="form-group">
+              <label class="form-label" for="class-name">Class name</label>
+              <input class="form-control" id="class-name" name="name" type="text" maxlength="80" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="class-category">Learning level</label>
+              <select class="form-control" id="class-category" name="category" required>
+                <option value="">Choose a level</option>
+                <option value="Early Childhood">Early Childhood</option>
+                <option value="Primary">Primary</option>
+                <option value="Junior High School">Junior High School</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="class-capacity">Capacity</label>
+              <input class="form-control" id="class-capacity" name="capacity" type="number" min="1" max="500" step="1" required>
+            </div>
+          </div>
+          <label class="confirmation-check class-open-check">
+            <input id="class-admission-open" name="admissionOpen" type="checkbox" checked>
+            <span>Accepting applications for this class</span>
+          </label>
+          <p class="form-message" id="class-message" role="status" aria-live="polite" hidden></p>
+          <div class="form-actions">
+            <button class="button button--primary" id="class-submit-button" type="submit">Add class</button>
+            <button class="button button--secondary" id="class-cancel-edit" type="button" hidden>Cancel edit</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card class-list-panel" aria-labelledby="class-list-title">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow eyebrow--green">Class list</p>
+            <h2 id="class-list-title">Capacity and admissions</h2>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Class</th>
+                <th scope="col">Learning level</th>
+                <th scope="col">Capacity</th>
+                <th scope="col">Approved</th>
+                <th scope="col">Vacancies</th>
+                <th scope="col">Admissions</th>
+                <th scope="col"><span class="visually-hidden">Actions</span></th>
+              </tr>
+            </thead>
+            <tbody id="class-table-body"></tbody>
+          </table>
+        </div>
+        <p class="form-help" id="class-count" aria-live="polite"></p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span data-current-year>2026</span> Kingdom Montessori School</p>
+      <p>Learn • Grow • Excel</p>
+    </div>
+  </footer>
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/classes.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

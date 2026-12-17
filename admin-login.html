@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administrator Login | Kingdom Montessori School</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <div class="brand">
+        <img class="brand__logo" src="assets/images/logo.SVG" alt="" width="64" height="76">
+        <span class="brand__text">
+          <strong>Kingdom Montessori School</strong>
+          
+        </span>
+      </div>
+      <div class="header-actions">
+        <a class="button button--secondary" href="index.html">Back to home</a>
+      </div>
+    </div>
+  </header>
+
+  <main tabindex="-1" id="main-content" class="auth-section">
+    <div class="container">
+      <section class="card auth-card" aria-labelledby="admin-login-title">
+        <p class="eyebrow eyebrow--green">Administrator portal</p>
+        <h1 id="admin-login-title">Administrator sign in</h1>
+        <p class="auth-card__intro">
+          Sign in to review applications and manage school admissions.
+        </p>
+
+        <form id="admin-login-form" autocomplete="off" data-clear-on-pageshow>
+          <div class="form-group">
+            <label class="form-label" for="admin-username">Username</label>
+            <input
+              class="form-control"
+              id="admin-username"
+              name="username"
+              type="text"
+              autocomplete="off"
+              readonly
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="admin-password">Password</label>
+            <input
+              class="form-control"
+              id="admin-password"
+              name="password"
+              type="password"
+              autocomplete="new-password"
+              readonly
+              required
+            >
+          </div>
+
+          <p
+            class="form-message"
+            id="admin-login-message"
+            role="status"
+            aria-live="polite"
+            hidden
+          ></p>
+
+          <button class="button button--primary auth-card__submit" type="submit">
+            Sign in
+          </button>
+        </form>
+
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span data-current-year>2026</span> Kingdom Montessori School</p>
+      <p>Learn • Grow • Excel</p>
+    </div>
+  </footer>
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/admin-auth.js"></script>
+  <script src="js/password-visibility.js"></script>
+  <script src="js/clear-auth-forms.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

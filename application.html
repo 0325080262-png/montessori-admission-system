@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admission Application | Kingdom Montessori School</title>
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <div class="brand">
+        <img class="brand__logo" src="assets/images/logo.SVG" alt="" width="64" height="76">
+        <span class="brand__text">
+          <strong>Kingdom Montessori School</strong>
+          
+        </span>
+      </div>
+      <div class="header-actions">
+        <a class="button button--secondary" href="parent-dashboard.html">Back to dashboard</a>
+      </div>
+    </div>
+  </header>
+
+  <main tabindex="-1" id="main-content" class="application-page">
+    <div class="container">
+      <div class="application-heading">
+        <p class="eyebrow eyebrow--green">Parent portal</p>
+        <h1>Admission application</h1>
+        <p>Complete each section. Required fields are marked with an asterisk.</p>
+      </div>
+
+      <form id="admission-application-form">
+        <fieldset class="card form-section">
+          <legend>Child information</legend>
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label" for="child-full-name">Child’s full name *</label>
+              <input class="form-control" id="child-full-name" name="childFullName"
+                     type="text" maxlength="120" autocomplete="off" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="date-of-birth">Date of birth *</label>
+              <input class="form-control" id="date-of-birth" name="dateOfBirth"
+                     type="date" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="gender">Gender *</label>
+              <select class="form-control" id="gender" name="gender" required>
+                <option value="">Choose an option</option>
+                <option value="Female">Female</option>
+                <option value="Male">Male</option>
+                <option value="Prefer not to say">Prefer not to say</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="class-applied-for">Class applied for *</label>
+              <select class="form-control" id="class-applied-for"
+                      name="classAppliedFor" required>
+                <option value="">Choose a class</option>
+              </select>
+            </div>
+
+            <div class="form-group form-grid__full">
+              <label class="form-label" for="child-address">Residential address *</label>
+              <textarea class="form-control" id="child-address" name="childAddress"
+                        rows="3" maxlength="300" required></textarea>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="card form-section">
+          <legend>Parent or guardian information</legend>
+          <div class="form-grid">
+            <div class="form-group parent-name-field">
+              <label class="form-label" for="guardian-full-name">Full name *</label>
+              <input class="form-control" id="guardian-full-name" name="guardianFullName"
+                     type="text" maxlength="120" autocomplete="name" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="guardian-phone">Phone number *</label>
+              <input class="form-control" id="guardian-phone" name="guardianPhone"
+                     type="tel" maxlength="30" autocomplete="tel" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="guardian-email">Email address *</label>
+              <input class="form-control" id="guardian-email" name="guardianEmail"
+                     type="email" maxlength="150" autocomplete="email" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="relationship">Relationship to child *</label>
+              <select class="form-control" id="relationship" name="relationship" required>
+                <option value="">Choose an option</option>
+                <option value="Mother">Mother</option>
+                <option value="Father">Father</option>
+                <option value="Guardian">Guardian</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group form-grid__full">
+              <label class="form-label" for="guardian-address">Residential address *</label>
+              <textarea class="form-control" id="guardian-address" name="guardianAddress"
+                        rows="3" maxlength="300" required></textarea>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="card form-section">
+          <legend>Medical information</legend>
+          <p class="form-help">Share relevant information the school should know.</p>
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label" for="medical-conditions">Medical conditions</label>
+              <textarea class="form-control" id="medical-conditions"
+                        name="medicalConditions" rows="3" maxlength="1000"></textarea>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="allergies">Allergies</label>
+              <textarea class="form-control" id="allergies" name="allergies"
+                        rows="3" maxlength="1000"></textarea>
+            </div>
+
+            <div class="form-group form-grid__full">
+              <label class="form-label" for="medical-other">Other important information</label>
+              <textarea class="form-control" id="medical-other" name="medicalOther"
+                        rows="3" maxlength="1000"></textarea>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="card form-section">
+          <legend>Previous school information</legend>
+          <p class="form-help">Complete this section if the child has attended another school.</p>
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label" for="previous-school">Previous school name</label>
+              <input class="form-control" id="previous-school" name="previousSchool"
+                     type="text" maxlength="150">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="previous-class">Previous class</label>
+              <input class="form-control" id="previous-class" name="previousClass"
+                     type="text" maxlength="80">
+            </div>
+
+            <div class="form-group form-grid__full">
+              <label class="form-label" for="academic-information">Relevant academic information</label>
+              <textarea class="form-control" id="academic-information"
+                        name="academicInformation" rows="3" maxlength="1000"></textarea>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="card form-section">
+          <legend>Supporting documents</legend>
+          <p class="form-help">
+            JPG, PNG, or PDF files only. Keep each file under 300 KB.
+          </p>
+          <p class="form-help">
+            Need files for a walkthrough? <a href="sample-records.html">Download the individual prototype sample records</a>.
+          </p>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label" for="passport-photo">Passport photograph *</label>
+              <input class="form-control document-input" id="passport-photo"
+                     name="passportPhoto" type="file" accept=".jpg,.jpeg,.png,.pdf" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="birth-certificate">Birth certificate *</label>
+              <input class="form-control document-input" id="birth-certificate"
+                     name="birthCertificate" type="file" accept=".jpg,.jpeg,.png,.pdf" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="immunization-record">Immunization record *</label>
+              <input class="form-control document-input" id="immunization-record"
+                     name="immunizationRecord" type="file" accept=".jpg,.jpeg,.png,.pdf" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="medical-report">Medical report (optional)</label>
+              <input class="form-control document-input" id="medical-report"
+                     name="medicalReport" type="file" accept=".jpg,.jpeg,.png,.pdf">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="previous-school-report">
+                Previous school report (optional)
+              </label>
+              <input class="form-control document-input" id="previous-school-report"
+                     name="previousSchoolReport" type="file" accept=".jpg,.jpeg,.png,.pdf">
+            </div>
+          </div>
+
+          <ul class="selected-documents" id="selected-documents"
+              aria-live="polite"></ul>
+        </fieldset>
+
+        <label class="confirmation-check">
+          <input type="checkbox" name="confirmInformation" required>
+          <span>I confirm that the information provided is accurate. *</span>
+        </label>
+
+        <p class="form-message" id="application-message"
+           role="status" aria-live="polite" hidden></p>
+
+        <div class="form-actions">
+          <a class="button button--secondary" href="parent-dashboard.html">Cancel</a>
+          <button class="button button--primary" type="submit">
+            Submit application
+          </button>
+        </div>
+      </form>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span data-current-year>2026</span> Kingdom Montessori School</p>
+      <p>Learn • Grow • Excel</p>
+    </div>
+  </footer>
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/document-utils.js?v=2"></script>
+  <script src="js/documents.js?v=2"></script>
+  <script src="js/application.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+@page {
+  size: auto;
+  margin: 0;
+}
+
+@media print {
+  :root {
+    --color-page: #ffffff;
+    --color-surface: #ffffff;
+    --color-text: #17233a;
+    --color-text-muted: #56647a;
+    --color-border: #cbd3df;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #17233a !important;
+    font-size: 10.5pt;
+  }
+
+  body {
+    display: block;
+    min-height: 0;
+    padding: 14mm;
+    line-height: 1.45;
+  }
+
+  body > main {
+    flex: none;
+  }
+
+  .site-header,
+  .site-footer,
+  .no-print,
+  .review-actions,
+  .form-message {
+    display: none !important;
+  }
+
+  .container {
+    width: 100%;
+    max-width: none;
+  }
+
+  .tracking-page,
+  .review-page {
+    padding: 0;
+  }
+
+  .card {
+    break-inside: avoid;
+    border-color: #cbd3df;
+    box-shadow: none;
+  }
+
+  .tracking-layout,
+  .review-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .tracking-summary {
+    break-inside: avoid;
+  }
+
+  .review-section,
+  .tracking-panel {
+    padding: 14px;
+  }
+
+  .review-document-preview {
+    max-width: 72px;
+    max-height: 72px;
+  }
+
+  a {
+    color: #173f82;
+    text-decoration: none;
+  }
+
+  a[href]::after {
+    content: none !important;
+  }
+
+  body[data-print-target="application-print-document"] .tracking-heading,
+  body[data-print-target="admission-letter"] .tracking-heading {
+    display: none !important;
+  }
+
+  body[data-print-target="application-print-document"] .tracking-heading,
+  body[data-print-target="admission-letter"] .tracking-heading,
+  .review-page .eyebrow--green,
+  .review-page__title {
+    display: none !important;
+  }
+
+  body[data-print-target="application-print-document"] #tracking-content > :not(#application-print-document),
+  body[data-print-target="admission-letter"] #tracking-content > :not(#admission-letter) {
+    display: none !important;
+  }
+
+  .application-print-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .application-print-group,
+  .application-print-documents,
+  .admission-letter {
+    break-inside: avoid;
+  }
+
+  .application-print-document,
+  .admission-letter {
+    margin-top: 0;
+  }
+
+  .application-print-document {
+    break-inside: auto;
+  }
+
+  .print-letterhead {
+    display: flex;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #d8b44a;
+  }
+
+  .print-letterhead img {
+    width: 64px;
+    height: 74px;
+  }
+
+  .print-letterhead strong {
+    color: #0b2451;
+    font-size: 15pt;
+  }
+
+  .print-letterhead span {
+    color: #56647a;
+  }
+}

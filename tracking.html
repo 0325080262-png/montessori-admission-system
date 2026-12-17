@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track Application | Kingdom Montessori School</title>
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <div class="brand">
+        <img class="brand__logo" src="assets/images/logo.SVG" alt="" width="64" height="76">
+        <span class="brand__text">
+          <strong>Kingdom Montessori School</strong>
+          
+        </span>
+      </div>
+      <div class="header-actions no-print">
+        <a class="button button--secondary" href="parent-dashboard.html">Back to dashboard</a>
+      </div>
+    </div>
+  </header>
+
+  <main tabindex="-1" id="main-content" class="tracking-page">
+    <div class="container">
+      <div class="tracking-heading">
+        <p class="eyebrow eyebrow--green">Parent portal</p>
+        <h1>Application tracking</h1>
+        <p>Follow the progress of your child’s admission application.</p>
+      </div>
+
+      <p class="tracking-error form-message form-message--error" id="tracking-error" hidden>
+        This application could not be found in your account.
+        <a href="parent-dashboard.html">Return to your dashboard</a>
+      </p>
+
+      <div id="tracking-content" hidden>
+        <section class="card tracking-summary">
+          <div>
+            <p class="eyebrow">Application reference</p>
+            <h2 id="tracking-reference"></h2>
+          </div>
+          <span class="status-badge" id="tracking-status"></span>
+        </section>
+
+        <div class="application-actions no-print">
+          <button class="button button--primary" type="button" data-print-page data-print-target="application-print-document">Print filled application</button>
+          <button class="button button--success" id="print-admission-letter" type="button" data-print-page data-print-target="admission-letter" hidden>Print admission letter</button>
+        </div>
+
+        <div class="tracking-layout">
+          <section class="card tracking-panel" aria-labelledby="progress-title">
+            <p class="eyebrow eyebrow--green">Progress</p>
+            <h2 id="progress-title">Application journey</h2>
+
+            <ol class="progress-steps" id="progress-steps">
+              <li data-step="submitted">
+                <strong>Application submitted</strong>
+                <span>Your application has been received.</span>
+              </li>
+              <li data-step="review">
+                <strong>Under review</strong>
+                <span>The school is reviewing the application.</span>
+              </li>
+              <li data-step="decision">
+                <strong>Decision made</strong>
+                <span>A decision will appear here when available.</span>
+              </li>
+            </ol>
+
+            <section class="remarks-panel" id="remarks-panel" hidden>
+              <h3 id="remarks-heading"></h3>
+              <p id="remarks-text"></p>
+            </section>
+          </section>
+
+          <section class="card tracking-panel" aria-labelledby="details-title">
+            <p class="eyebrow">Application details</p>
+            <h2 id="details-title">Applicant information</h2>
+
+            <dl class="tracking-details">
+              <div>
+                <dt>Child</dt>
+                <dd id="tracking-child"></dd>
+              </div>
+              <div>
+                <dt>Class applied for</dt>
+                <dd id="tracking-class"></dd>
+              </div>
+              <div>
+                <dt>Date submitted</dt>
+                <dd id="tracking-date"></dd>
+              </div>
+            </dl>
+          </section>
+        </div>
+
+        <section class="card application-print-document" id="application-print-document" aria-labelledby="print-application-title">
+          <div class="print-letterhead">
+            <img src="assets/images/logo.SVG" alt="Kingdom Montessori School crest" width="72" height="84">
+            <div>
+              <strong>Kingdom Montessori School</strong>
+              <span>Learn • Grow • Excel</span>
+              <span>Admissions Office</span>
+            </div>
+          </div>
+          <h2 id="print-application-title">Submitted admission application</h2>
+          <p class="application-print-reference">Reference: <strong id="print-reference"></strong></p>
+
+          <div class="application-print-grid">
+            <section class="application-print-group">
+              <h3>Child information</h3>
+              <dl class="review-details">
+                <div><dt>Full name</dt><dd id="print-child-name"></dd></div>
+                <div><dt>Date of birth</dt><dd id="print-child-dob"></dd></div>
+                <div><dt>Gender</dt><dd id="print-child-gender"></dd></div>
+                <div><dt>Class applied for</dt><dd id="print-child-class"></dd></div>
+                <div><dt>Residential address</dt><dd id="print-child-address"></dd></div>
+              </dl>
+            </section>
+
+            <section class="application-print-group">
+              <h3>Parent or guardian information</h3>
+              <dl class="review-details">
+                <div><dt>Full name</dt><dd id="print-guardian-name"></dd></div>
+                <div><dt>Relationship</dt><dd id="print-guardian-relationship"></dd></div>
+                <div><dt>Phone</dt><dd id="print-guardian-phone"></dd></div>
+                <div><dt>Email</dt><dd id="print-guardian-email"></dd></div>
+                <div><dt>Residential address</dt><dd id="print-guardian-address"></dd></div>
+              </dl>
+            </section>
+
+            <section class="application-print-group">
+              <h3>Medical information</h3>
+              <dl class="review-details">
+                <div><dt>Medical conditions</dt><dd id="print-medical-conditions"></dd></div>
+                <div><dt>Allergies</dt><dd id="print-medical-allergies"></dd></div>
+                <div><dt>Other information</dt><dd id="print-medical-other"></dd></div>
+              </dl>
+            </section>
+
+            <section class="application-print-group">
+              <h3>Previous school information</h3>
+              <dl class="review-details">
+                <div><dt>School</dt><dd id="print-previous-school"></dd></div>
+                <div><dt>Previous class</dt><dd id="print-previous-class"></dd></div>
+                <div><dt>Academic information</dt><dd id="print-academic-information"></dd></div>
+              </dl>
+            </section>
+          </div>
+
+          <section class="application-print-documents">
+            <h3>Supporting documents</h3>
+            <ul id="print-documents"></ul>
+          </section>
+          <p class="application-print-date">Submitted <time id="print-submitted-date"></time></p>
+        </section>
+
+        <section class="card admission-letter" id="admission-letter" aria-labelledby="admission-letter-title" hidden>
+          <div class="print-letterhead">
+            <img src="assets/images/logo.SVG" alt="Kingdom Montessori School crest" width="72" height="84">
+            <div>
+              <strong id="admission-letter-school">Kingdom Montessori School</strong>
+              <span>Learn • Grow • Excel</span>
+              <span>Admissions Office</span>
+            </div>
+          </div>
+          <p class="admission-letter-date" id="admission-letter-date"></p>
+          <h2 id="admission-letter-title">Admission Offer</h2>
+          <p>Dear <strong id="admission-letter-guardian"></strong>,</p>
+          <p>We are pleased to offer <strong id="admission-letter-child"></strong> admission to <strong id="admission-letter-class"></strong> for the <span id="admission-letter-year"></span> academic year.</p>
+          <p>Please contact the school office to complete the enrolment process. Kindly keep this letter and quote the application reference below when contacting the school.</p>
+          <p class="admission-letter-reference">Application reference: <strong id="admission-letter-reference"></strong></p>
+          <p class="admission-letter-signoff">Yours sincerely,</p>
+          <p><strong>Admissions Office</strong><br>Kingdom Montessori School</p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span data-current-year>2026</span> Kingdom Montessori School</p>
+      <p>Learn • Grow • Excel</p>
+    </div>
+  </footer>
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/document-utils.js?v=2"></script>
+  <script src="js/tracking.js?v=2"></script>
+  <script src="js/print.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

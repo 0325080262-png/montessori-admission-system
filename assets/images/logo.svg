@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="760" viewBox="0 0 640 760" role="img" aria-labelledby="title desc">
+  <title id="title">Kingdom Montessori School crest</title>
+  <desc id="desc">Royal blue and gold school shield with crown, rising sun, open book, school name, and motto.</desc>
+  <defs>
+    <linearGradient id="shieldBlue" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#173F82"/>
+      <stop offset="1" stop-color="#0B2451"/>
+    </linearGradient>
+    <path id="mottoArc" d="M140 632 Q320 666 500 632" fill="none"/>
+  </defs>
+  <path d="M320 20 594 112v228c0 185-111 310-274 399C157 650 46 525 46 340V112Z" fill="url(#shieldBlue)" stroke="#D8B44A" stroke-width="15"/>
+  <path d="M320 43 570 127v211c0 169-99 285-250 370C169 623 70 507 70 338V127Z" fill="none" stroke="#F5E7B4" stroke-opacity=".8" stroke-width="3"/>
+
+  <path d="M185 139 204 75l116 65 116-65 19 64-135 43Z" fill="#D8B44A" stroke="#F5E7B4" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="204" cy="75" r="10" fill="#FFF3C5"/><circle cx="320" cy="140" r="10" fill="#FFF3C5"/><circle cx="436" cy="75" r="10" fill="#FFF3C5"/>
+  <path d="M175 193h290" stroke="#D8B44A" stroke-width="5" stroke-linecap="round"/>
+  <text x="320" y="233" text-anchor="middle" fill="#FFF8E5" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" letter-spacing="4">KINGDOM</text>
+  <text x="320" y="267" text-anchor="middle" fill="#F2D989" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="600" letter-spacing="1.5">MONTESSORI SCHOOL</text>
+
+  <g transform="translate(0 35)">
+  <path d="M211 373a109 109 0 0 1 218 0" fill="none" stroke="#D8B44A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M320 291v20M249 312l10 17M391 312l-10 17M216 355l20 5M424 355l-20 5" stroke="#F5E7B4" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="320" cy="369" r="34" fill="#D8B44A"/>
+  <path d="M159 384q81-29 161 12 80-41 161-12v105q-81-25-161 17-80-42-161-17z" fill="#FFFDF5" stroke="#D8B44A" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M320 396v108M177 401q64-13 119 9M177 430q65-13 119 9M463 401q-64-13-119 9M463 430q-65-13-119 9" fill="none" stroke="#173F82" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <path d="M105 570q215 80 430 0v78q-215 52-430 0z" fill="#D8B44A" stroke="#F5E7B4" stroke-width="5"/>
+  <path d="m105 570-40-21v81l40 15M535 570l40-21v81l-40 15" fill="#B88E27" stroke="#F5E7B4" stroke-width="5" stroke-linejoin="round"/>
+  <text fill="#0B2451" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" letter-spacing="1.1"><textPath href="#mottoArc" startOffset="50%" text-anchor="middle">LEARN <tspan fill="#9B741A" font-size="26">•</tspan> GROW <tspan fill="#9B741A" font-size="26">•</tspan> EXCEL</textPath></text>
+</svg>
+
+
+
+
+
+
+
+

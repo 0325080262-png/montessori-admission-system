@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Review Application | Kingdom Montessori School</title>
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <div class="brand">
+        <img class="brand__logo" src="assets/images/logo.SVG" alt="" width="64" height="76">
+        <span class="brand__text">
+          <strong>Kingdom Montessori School</strong>
+          
+        </span>
+      </div>
+      <div class="header-actions no-print">
+        <a class="button button--secondary" href="admin-dashboard.html">Back to dashboard</a>
+      </div>
+    </div>
+  </header>
+
+  <main tabindex="-1" id="main-content" class="review-page">
+    <div class="container">
+      <p class="eyebrow eyebrow--green">Administrator portal</p>
+      <h1 class="review-page__title">Review application</h1>
+
+      <p class="form-message form-message--error" id="review-error" hidden>
+        This application could not be found.
+        <a href="admin-dashboard.html">Return to the administrator dashboard</a>
+      </p>
+
+      <div id="review-content" hidden>
+        <div class="print-letterhead">
+          <img src="assets/images/logo.SVG" alt="Kingdom Montessori School crest" width="72" height="84">
+          <div>
+            <strong>Kingdom Montessori School</strong>
+            <span>Learn • Grow • Excel</span>
+            <span>Admissions Office</span>
+          </div>
+        </div>
+        <section class="card review-summary">
+          <div>
+            <p class="eyebrow">Reference number</p>
+            <h2 id="review-reference"></h2>
+          </div>
+          <span class="status-badge" id="review-status"></span>
+          <p class="review-summary__date">
+            Submitted <time id="review-submitted"></time>
+          </p>
+        </section>
+
+        <div class="review-grid">
+          <section class="card review-section">
+            <h2>Child information</h2>
+            <dl class="review-details">
+              <div><dt>Full name</dt><dd id="review-child-name"></dd></div>
+              <div><dt>Date of birth</dt><dd id="review-child-dob"></dd></div>
+              <div><dt>Gender</dt><dd id="review-child-gender"></dd></div>
+              <div><dt>Class applied for</dt><dd id="review-child-class"></dd></div>
+              <div><dt>Address</dt><dd id="review-child-address"></dd></div>
+            </dl>
+          </section>
+
+          <section class="card review-section">
+            <h2>Parent or guardian</h2>
+            <dl class="review-details">
+              <div><dt>Full name</dt><dd id="review-guardian-name"></dd></div>
+              <div><dt>Relationship</dt><dd id="review-guardian-relationship"></dd></div>
+              <div><dt>Phone</dt><dd id="review-guardian-phone"></dd></div>
+              <div><dt>Email</dt><dd id="review-guardian-email"></dd></div>
+              <div><dt>Address</dt><dd id="review-guardian-address"></dd></div>
+            </dl>
+          </section>
+
+          <section class="card review-section">
+            <h2>Medical information</h2>
+            <dl class="review-details">
+              <div><dt>Conditions</dt><dd id="review-medical-conditions"></dd></div>
+              <div><dt>Allergies</dt><dd id="review-medical-allergies"></dd></div>
+              <div><dt>Other information</dt><dd id="review-medical-other"></dd></div>
+            </dl>
+          </section>
+
+          <section class="card review-section">
+            <h2>Previous school</h2>
+            <dl class="review-details">
+              <div><dt>School</dt><dd id="review-previous-school"></dd></div>
+              <div><dt>Previous class</dt><dd id="review-previous-class"></dd></div>
+              <div><dt>Academic information</dt><dd id="review-academic-info"></dd></div>
+            </dl>
+          </section>
+
+          <section class="card review-section review-documents-section">
+            <h2>Supporting documents</h2>
+            <ul class="review-documents" id="review-documents"></ul>
+          </section>
+
+          <section class="card review-section review-actions">
+            <h2>Decision</h2>
+            <div class="form-group">
+              <label class="form-label" for="admin-remarks">
+                Remarks or information requested
+              </label>
+              <textarea
+                class="form-control"
+                id="admin-remarks"
+                rows="4"
+                maxlength="1000"
+                placeholder="Required when rejecting or requesting information"
+              ></textarea>
+            </div>
+
+            <p class="form-message" id="review-message" role="status"
+               aria-live="polite" hidden></p>
+
+            <div class="review-action-buttons">
+              <button class="button button--success" id="approve-application"
+                      type="button">Approve</button>
+              <button class="button button--secondary" id="request-information"
+                      type="button">Request information</button>
+              <button class="button button--danger" id="reject-application"
+                      type="button">Reject</button>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span data-current-year>2026</span> Kingdom Montessori School</p>
+      <p>Learn • Grow • Excel</p>
+    </div>
+  </footer>
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/document-utils.js?v=2"></script>
+  <script src="js/review.js?v=2"></script>
+  <script src="js/print.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

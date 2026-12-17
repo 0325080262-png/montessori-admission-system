@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parent Dashboard | Kingdom Montessori School</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <div class="brand">
+        <img class="brand__logo" src="assets/images/logo.SVG" alt="" width="64" height="76">
+        <span class="brand__text">
+          <strong>Kingdom Montessori School</strong>
+          
+        </span>
+      </div>
+
+      <nav class="site-nav" aria-label="Parent navigation">
+        <a class="button button--primary" href="application.html">New application</a>
+        <a class="button button--secondary" href="tracking.html">Track application</a>
+        <button class="button button--secondary" id="logout-button" type="button">
+          Log out
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main tabindex="-1" id="main-content" class="dashboard-page">
+    <div class="container">
+      <section class="dashboard-heading">
+        <div>
+          <p class="eyebrow eyebrow--green">Parent portal</p>
+          <h1>Welcome, <span id="parent-name">Parent</span></h1>
+          <p>Review your applications and school updates here.</p>
+        </div>
+        <a class="button button--primary" href="application.html">
+          Start an application
+        </a>
+      </section>
+
+      <section class="dashboard-summary" aria-label="Application summary">
+        <article class="card summary-card">
+          <span class="summary-card__label">My applications</span>
+          <strong class="summary-card__number" id="application-count">0</strong>
+        </article>
+        <article class="card summary-card">
+          <span class="summary-card__label">Pending review</span>
+          <strong class="summary-card__number" id="pending-count">0</strong>
+        </article>
+        <article class="card summary-card">
+          <span class="summary-card__label">Approved</span>
+          <strong class="summary-card__number" id="approved-count">0</strong>
+        </article>
+      </section>
+
+      <div class="dashboard-grid">
+        <section class="card dashboard-panel" aria-labelledby="applications-title">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Admissions</p>
+              <h2 id="applications-title">My applications</h2>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Child</th>
+                  <th scope="col">Class</th>
+                  <th scope="col">Reference</th>
+                  <th scope="col">Status</th>
+                  <th scope="col"><span class="visually-hidden">Details</span></th>
+                </tr>
+              </thead>
+              <tbody id="applications-table-body">
+                <tr>
+                  <td colspan="5" class="empty-table-message">
+                    Your applications will appear here.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="card dashboard-panel" aria-labelledby="notifications-title">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow eyebrow--green">Updates</p>
+              <h2 id="notifications-title">Notifications</h2>
+            </div>
+            <button class="button button--secondary notification-mark-all" id="mark-all-notifications-read" type="button" hidden>Mark all read</button>
+          </div>
+
+          <div id="notifications-list" class="notifications-list">
+            <p class="empty-state">You have no notifications yet.</p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span data-current-year>2026</span> Kingdom Montessori School</p>
+      <p>Learn • Grow • Excel</p>
+    </div>
+  </footer>
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/notifications.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

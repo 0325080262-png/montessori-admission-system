@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administrator Dashboard | Kingdom Montessori School</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <div class="brand">
+        <img class="brand__logo" src="assets/images/logo.SVG" alt="" width="64" height="76">
+        <span class="brand__text">
+          <strong>Kingdom Montessori School</strong>
+          
+        </span>
+      </div>
+
+      <nav class="site-nav" aria-label="Administrator navigation">
+        <a class="button button--secondary" href="class-management.html">Manage classes</a>
+        <button class="button button--secondary" id="admin-logout-button" type="button">
+          Log out
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main tabindex="-1" id="main-content" class="admin-dashboard-page">
+    <div class="container">
+      <section class="dashboard-heading">
+        <div>
+          <p class="eyebrow eyebrow--green">Administrator portal</p>
+          <h1>Admissions overview</h1>
+          <p>Review current applications and class availability.</p>
+        </div>
+      </section>
+      <p class="form-message form-message--error" id="admin-session-message" role="status" aria-live="polite" hidden></p>
+
+      <section class="admin-summary" aria-label="Admission statistics">
+        <button class="card summary-card summary-card--button" type="button" data-status-filter="" aria-pressed="false" aria-label="Show all applications">
+          <span class="summary-card__label">Total applications</span>
+          <strong class="summary-card__number" id="total-applications">0</strong>
+        </button>
+        <button class="card summary-card summary-card--button" type="button" data-status-filter="Pending" aria-pressed="false" aria-label="Show pending applications">
+          <span class="summary-card__label">Pending</span>
+          <strong class="summary-card__number" id="pending-applications">0</strong>
+        </button>
+        <button class="card summary-card summary-card--button" type="button" data-status-filter="Approved" aria-pressed="false" aria-label="Show approved applications">
+          <span class="summary-card__label">Approved</span>
+          <strong class="summary-card__number" id="approved-applications">0</strong>
+        </button>
+        <button class="card summary-card summary-card--button" type="button" data-status-filter="Rejected" aria-pressed="false" aria-label="Show rejected applications">
+          <span class="summary-card__label">Rejected</span>
+          <strong class="summary-card__number" id="rejected-applications">0</strong>
+        </button>
+        <button class="card summary-card summary-card--button" type="button" data-status-filter="Needs Information" aria-pressed="false" aria-label="Show applications needing information">
+          <span class="summary-card__label">Needs information</span>
+          <strong class="summary-card__number" id="needs-info-applications">0</strong>
+        </button>
+        <a class="card summary-card summary-card--link" href="class-management.html" aria-label="Manage classes">
+          <span class="summary-card__label">Classes</span>
+          <strong class="summary-card__number" id="total-classes">0</strong>
+        </a>
+        <a class="card summary-card summary-card--link" href="class-management.html" aria-label="View class vacancies">
+          <span class="summary-card__label">Available vacancies</span>
+          <strong class="summary-card__number" id="available-vacancies">0</strong>
+        </a>
+      </section>
+
+      <section class="card admin-chart-panel" aria-labelledby="class-chart-title">
+        <p class="eyebrow">Applications</p>
+        <h2 id="class-chart-title">Applications by class</h2>
+        <div class="class-chart" id="class-chart"></div>
+      </section>
+
+      <section class="card admin-applications-panel" id="admin-applications-panel" aria-labelledby="all-applications-title">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow eyebrow--green">Manage applications</p>
+            <h2 id="all-applications-title">All applications</h2>
+          </div>
+        </div>
+
+        <div class="application-filters">
+          <div class="form-group">
+            <label class="form-label" for="application-search">Search</label>
+            <input
+              class="form-control"
+              id="application-search"
+              type="search"
+              placeholder="Child name or reference number"
+            >
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="class-filter">Class</label>
+            <select class="form-control" id="class-filter">
+              <option value="">All classes</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="status-filter">Status</label>
+            <select class="form-control" id="status-filter">
+              <option value="">All statuses</option>
+              <option value="Pending">Pending</option>
+              <option value="Needs Information">Needs Information</option>
+              <option value="Approved">Approved</option>
+              <option value="Rejected">Rejected</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Child</th>
+                <th scope="col">Class</th>
+                <th scope="col">Reference</th>
+                <th scope="col">Submitted</th>
+                <th scope="col">Status</th>
+                <th scope="col"><span class="visually-hidden">Review</span></th>
+              </tr>
+            </thead>
+            <tbody id="admin-applications-table">
+              <tr>
+                <td colspan="6" class="empty-table-message">
+                  Applications will appear here.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="form-help" id="application-result-count" aria-live="polite"></p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span data-current-year>2026</span> Kingdom Montessori School</p>
+      <p>Learn • Grow • Excel</p>
+    </div>
+  </footer>
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parent Registration | Kingdom Montessori School</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <div class="brand">
+        <img class="brand__logo" src="assets/images/logo.SVG" alt="" width="64" height="76">
+        <span class="brand__text">
+          <strong>Kingdom Montessori School</strong>
+          
+        </span>
+      </div>
+      <div class="header-actions">
+        <a class="button button--secondary" href="index.html">Back to home</a>
+      </div>
+    </div>
+  </header>
+
+  <main tabindex="-1" id="main-content" class="auth-section">
+    <div class="container">
+      <section class="card auth-card" aria-labelledby="registration-title">
+        <p class="eyebrow eyebrow--green">Parent portal</p>
+        <h1 id="registration-title">Create your parent account</h1>
+        <p class="auth-card__intro">
+          Register to submit an admission application and follow its progress.
+        </p>
+
+        <form id="parent-registration-form" autocomplete="off" data-clear-on-pageshow>
+          <div class="form-group parent-name-field">
+            <label class="form-label" for="full-name">Parent or guardian full name</label>
+            <input
+              class="form-control"
+              id="full-name"
+              name="fullName"
+              type="text"
+              autocomplete="off"
+              maxlength="100"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="email">Email address</label>
+            <input
+              class="form-control"
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="off"
+              maxlength="150"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="phone">Phone number</label>
+            <input
+              class="form-control"
+              id="phone"
+              name="phone"
+              type="tel"
+              autocomplete="off"
+              inputmode="tel"
+              maxlength="30"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="password">Password</label>
+            <input
+              class="form-control"
+              id="password"
+              name="password"
+              type="password"
+              autocomplete="off"
+              minlength="8"
+              required
+              aria-describedby="password-help"
+            >
+            <p class="form-help" id="password-help">
+              Use at least 8 characters.
+            </p>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="confirm-password">Confirm password</label>
+            <input
+              class="form-control"
+              id="confirm-password"
+              name="confirmPassword"
+              type="password"
+              autocomplete="off"
+              minlength="8"
+              required
+            >
+          </div>
+
+          <p
+            class="form-message"
+            id="registration-message"
+            role="status"
+            aria-live="polite"
+            hidden
+          ></p>
+
+          <button class="button button--primary auth-card__submit" type="submit">
+            Create account
+          </button>
+        </form>
+
+        <p class="auth-card__footer">
+          Already registered?
+          <a href="login.html">Sign in</a>
+        </p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span data-current-year>2026</span> Kingdom Montessori School</p>
+      <p>Learn • Grow • Excel</p>
+    </div>
+  </footer>
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/clear-auth-forms.js"></script>
+  <script src="js/password-visibility.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
